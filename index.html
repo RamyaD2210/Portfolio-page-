@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ramya D | Portfolio</title>
+  <style>
+    * { box-sizing: border-box; }
+    body { margin: 0; font-family: Arial, sans-serif; line-height: 1.6; color: #243047; background: #f4f7fb; }
+    header { background: #172554; color: white; padding: 24px 8%; display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; }
+    header h1 { margin: 0; font-size: 1.5rem; }
+    nav a { color: white; text-decoration: none; margin: 0 10px; }
+    main { max-width: 1000px; margin: auto; padding: 28px 20px; }
+    section { background: white; margin: 22px 0; padding: 28px; border-radius: 14px; box-shadow: 0 4px 16px #17255412; }
+    .intro { display: flex; gap: 24px; align-items: center; }
+    .intro img { width: 130px; height: 130px; border-radius: 50%; border: 4px solid #dbeafe; }
+    h2 { color: #1d4ed8; margin-top: 0; }
+    .skills { display: flex; flex-wrap: wrap; gap: 10px; padding: 0; list-style: none; }
+    .skills li { background: #dbeafe; color: #1e40af; padding: 8px 14px; border-radius: 20px; }
+    .cards { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; }
+    article { border: 1px solid #e2e8f0; border-radius: 10px; padding: 18px; background: #fbfdff; }
+    article h3 { margin-top: 0; color: #172554; }
+    label { display: block; margin: 12px 0 5px; font-weight: bold; }
+    input, textarea { width: 100%; padding: 11px; border: 1px solid #cbd5e1; border-radius: 7px; font: inherit; }
+    button { margin-top: 14px; padding: 11px 20px; border: 0; border-radius: 7px; background: #1d4ed8; color: white; cursor: pointer; }
+    footer { text-align: center; padding: 22px; background: #172554; color: white; }
+    @media (max-width: 700px) { .intro { flex-direction: column; text-align: center; } .cards { grid-template-columns: 1fr; } header { gap: 12px; } nav a { margin: 0 6px; } }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Ramya D</h1>
+    <nav aria-label="Main navigation">
+      <a href="#about">About</a>
+      <a href="#skills">Skills</a>
+      <a href="#projects">Projects</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="intro" id="about">
+      <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160' viewBox='0 0 160 160'%3E%3Crect width='160' height='160' fill='%23dbeafe'/%3E%3Ccircle cx='80' cy='58' r='30' fill='%2360a5fa'/%3E%3Cpath d='M25 150c5-38 28-55 55-55s50 17 55 55' fill='%231d4ed8'/%3E%3C/svg%3E"
+           alt="Illustrated profile avatar of a person">
+      <div>
+        <h2>About Me</h2>
+        <p>Hello! I am Ramya, an aspiring developer interested in Python, web development and AI automation. I enjoy learning new technologies and building useful projects.</p>
+      </div>
+    </section>
+
+    <section id="skills">
+      <h2>My Skills</h2>
+      <ul class="skills">
+        <li>Python</li><li>HTML</li><li>CSS</li><li>Django</li>
+        <li>Pandas</li><li>Data Analytics</li><li>Agentic AI</li>
+      </ul>
+    </section>
+
+    <section id="projects">
+      <h2>My Projects</h2>
+      <div class="cards">
+        <article>
+          <h3>Smart Interview Preparation Portal</h3>
+          <p>A Django-based learning portal with interview questions, quizzes and preparation resources.</p>
+        </article>
+        <article>
+          <h3>Movie Booking Website</h3>
+          <p>A web application concept for browsing movies, selecting seats and managing bookings.</p>
+        </article>
+        <article>
+          <h3>Food Delivery Analytics</h3>
+          <p>A beginner data analytics project to explore restaurant and food delivery trends using Python and Pandas.</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="contact">
+      <h2>Contact Me</h2>
+      <form action="#" method="post">
+        <label for="name">Name</label>
+        <input type="text" id="name" name="name" placeholder="Enter your name" required>
+
+        <label for="email">Email</label>
+        <input type="email" id="email" name="email" placeholder="Enter your email" required>
+
+        <label for="message">Message</label>
+        <textarea id="message" name="message" rows="4" placeholder="Write your message" required></textarea>
+
+        <button type="submit">Send Message</button>
+      </form>
+      <p><small>Note: This is a front-end demonstration form; it does not send messages to a server.</small></p>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 Ramya D. All rights reserved.</p>
+  </footer>
+</body>
+</html>
